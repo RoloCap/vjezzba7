@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multimedijalni elementi — prezentacija</title>
+  <style>
+    body {
+      font-family: "Inter", Arial, sans-serif;
+      background: #f3f4f7;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+
+    header {
+      background: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #1c1c1c;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #555;
+      font-size: 1rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 14px;
+      margin-bottom: 30px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    .section h2 {
+      margin-top: 0;
+      font-size: 1.4rem;
+      font-weight: 600;
+      border-bottom: 2px solid #e7e9ef;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+
+    img, video, audio, iframe, embed {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    picture img {
+      width: 100%;
+    }
+
+    form label {
+      font-weight: 600;
+      display: block;
+      margin-top: 15px;
+    }
+
+    form input, form button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border-radius: 8px;
+      border: 1px solid #ccd2dd;
+      font-size: 1rem;
+    }
+
+    button {
+      background: #2d64ff;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: 0.2s ease;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      background: #1c4cd1;
+    }
+
+    a {
+      color: #2d64ff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .description {
+      font-size: 0.95rem;
+      color: #555;
+      margin-top: 15px;
+      line-height: 1.6;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Vježba 7</h1>
+  <p>Vito Špicar</p>
+</header>
+
+<main>
+
+  <div class="section">
+    <h2>1. Slika &lt;img&gt;</h2>
+    <p class="description">Logo</p>
+    <img src="Untitled-3-01.png" alt="logo">
+  </div>
+
+
+  <div class="section">
+    <h2>3. Image Map — &lt;map&gt; + &lt;area&gt;</h2>
+    <p class="description">Image map omogućuje definiranje klikabilnih područja na slici. Ovdje su prikazana dva različita oblika.</p>
+    <img src="instagram-new-logo-youtube-icon-printed-white-paper-kiev-ukraine-july-76831749.webp" alt="ikone" usemap="#mapa">
+    <map name="mapa">
+      <area shape="rect" coords="0,0,420,242" href="https://www.instagram.com/" alt="Lijevi dio slike">
+      <area shape="rect" coords="420,0,560,242" href="https://www.youtube.com/" alt="Desni dio slike">
+    </map>
+  </div>
+
+  <div class="section">
+    <h2>Video</h2>
+    <p class="description">Jedan video s mojeg desktopa</p>
+    <video controls>
+      <source src="Drip.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div class="section">
+    <h2>5. Audio — &lt;audio&gt;</h2>
+    <p class="description">Jedan audio s mojeg desktopa</p>
+    <audio controls>
+      <source src="Upside Down.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <div class="section">
+    <h2>YouTube</h2>
+    <p class="description">najbolji nastup</p>
+
+    <h3>Michael Jackson</h3>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jQY_QL_wvQU?si=6vh_IJbGyz4jHs9Z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <h3 style="margin-top:25px;">Seminar</h3>
+    <embed src="Seminar.pdf" type="application/pdf" height="320">
+  </div>
+
+  <div class="section">
+    <p class="description">Svoju datoteku pošalji ovdje</p>
+
+    <form>
+      <label>Ime i prezime</label>
+      <input type="text" placeholder="Unesite ime" required>
+
+      <label>Dodaj multimedijsku datoteku</label>
+      <input type="file" accept="image/*,video/*,audio/*">
+
+      <button type="submit" onclick="alert('Poslano &#128540')">Pošalji</button>
+    </form>
+
+    <a href="#"><button style="padding: 10px; border-radius: 20px; ">početak</button></a>
+  </div>
+
+</main>
+
+</body>
+</html>
